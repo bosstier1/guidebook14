@@ -4,7 +4,7 @@
   "compatibility_date": "2025-06-01",
   "workers_dev": true,
   "vars": {
-    "SITE_ORIGIN": "https://YOUR-NAME.github.io/YOUR-REPOSITORY/"
+    "SITE_ORIGIN": "https://bosstier1.github.io/guidebook14/"
   },
   "durable_objects": {
     "bindings": [
