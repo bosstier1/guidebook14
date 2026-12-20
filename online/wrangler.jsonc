@@ -1,0 +1,25 @@
+{
+  "name": "guide-book-14-presence",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-06-01",
+  "workers_dev": true,
+  "vars": {
+    "SITE_ORIGIN": "https://YOUR-NAME.github.io/YOUR-REPOSITORY/"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "VISITORS",
+        "class_name": "Visitors"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Visitors"
+      ]
+    }
+  ]
+}
