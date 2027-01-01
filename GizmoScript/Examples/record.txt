@@ -1,0 +1,9 @@
+on start
+  out rec1 1
+end
+on hear rec1
+  show display1 heard
+end
+on press button1
+  play rec1
+end

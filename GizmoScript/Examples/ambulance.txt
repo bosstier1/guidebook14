@@ -1,0 +1,17 @@
+on point pointer1
+  target pointed
+  drive motor1 selected
+end
+on arrive motor1
+  drive motor1 stop
+  loaded = strap()
+  if loaded then
+    ok = siren("medical","security",6)
+    drive motor1 follow
+  end
+end
+on press button1
+  drive motor1 stop
+  done = unstrap()
+  ok = siren("off")
+end

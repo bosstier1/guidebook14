@@ -1,0 +1,7 @@
+on start
+  ok = dock(1,"unload")
+  drive motor1 follow
+end
+on press button1
+  ok = dock("now","unload")
+end

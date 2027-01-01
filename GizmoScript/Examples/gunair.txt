@@ -1,0 +1,38 @@
+on start
+  out safety1 0
+end
+on point pointer1
+  if read(pointer1, "tile") then
+    target none
+    drive motor1 stop
+    write gps1 "point" 1
+    if read(gps1, "result") then
+      drive motor1 beacon
+    end
+    stop
+  end
+  drive motor1 stop
+  if not read(pointer1) or read(pointer1, "distance") > 8 then
+    stop
+  end
+  target pointed
+  if read(iff1, "friendly") then
+    stop
+  end
+  if read(ammo1, "count") <= 0 then
+    if read(ammo1, "spare") then
+      out ammo1 1
+    end
+    stop
+  end
+  out safety1 1
+  if read(safety1, "armed") then
+    if read(trigger1, "ready") then
+      fire
+    end
+  end
+  out safety1 0
+end
+on lost motor1
+  drive motor1 stop
+end

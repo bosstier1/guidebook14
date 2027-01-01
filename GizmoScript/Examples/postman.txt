@@ -1,0 +1,12 @@
+on start
+  drive motor1 follow
+  ok = eyes("happy")
+  ok = paint("number",42)
+end
+on press button1
+  ok = pda("Жду поручения")
+end
+on event "pda"
+  ok = task(value)
+  ok = eyes("blink")
+end

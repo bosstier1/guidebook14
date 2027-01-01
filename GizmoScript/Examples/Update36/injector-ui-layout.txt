@@ -1,0 +1,12 @@
+<screen theme="medical" gap="8">
+  <heading>Автоинъектор</heading>
+  <readout value="{stock}" unit="ед."/>
+  <progress value="{stock}" max="30" color="gold"/>
+  <when value="{reply}" equals="no_target">
+    <text>Нет пассажира</text>
+  </when>
+  <when value="{reply}" equals="empty">
+    <text>Не хватает смеси</text>
+  </when>
+  <text value="{reply}"/>
+</screen>

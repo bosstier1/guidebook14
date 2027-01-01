@@ -1,0 +1,14 @@
+on start
+  out cam1 1
+  drive motor1 stop
+  slot = 1
+end
+on point pointer1
+  target none
+  drive motor1 stop
+  write gps1 "point" slot
+  if read(gps1, "result") then
+    slot = 3 - slot
+    drive motor1 patrol
+  end
+end

@@ -1,0 +1,11 @@
+on start
+  show display1 "WAIT MMI"
+  drive motor1 stop
+end
+on pilot mmi1
+  if value then
+    show display1 "PILOT"
+  else
+    show display1 "AUTO"
+  end
+end

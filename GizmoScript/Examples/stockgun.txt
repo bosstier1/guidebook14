@@ -1,0 +1,12 @@
+on start
+  out safety1 0
+end
+on tick
+  write display1 "1" "Боезапас: " + str(read(ammo1, "count"))
+  write display1 "2" "Запасной: " + str(read(ammo1, "spare"))
+end
+on press button1
+  if read(ammo1, "spare") then
+    out ammo1 1
+  end
+end

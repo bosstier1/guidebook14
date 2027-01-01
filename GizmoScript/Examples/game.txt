@@ -1,0 +1,24 @@
+on start
+  sprite hero 70 140 hamster
+  sprite food 70 0 apple
+end
+on tick
+  if held left and x(hero) >= 5 then
+    move hero -5 0
+  end
+  if held right and x(hero) <= 137 then
+    move hero 5 0
+  end
+  move food 0 3
+  if hit(hero, food) then
+    place food rand(0, 140) 0
+    score 1
+    beep
+    if score >= 10 then
+      win
+    end
+  end
+  if y(food) > 160 then
+    lose
+  end
+end

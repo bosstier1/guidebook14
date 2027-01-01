@@ -1,0 +1,24 @@
+on press button1
+  phase = 1
+  due = time() + rand(2, 6)
+  out light1 0
+  show display1 "Иди"
+end
+on tick
+  if phase == 1 and time() >= due then
+    phase = 2
+    due = time() + 1
+    out light1 1
+    show display1 "Замри"
+  elif phase == 2 and time() >= due then
+    if read(accel1) >= 0.2 then
+      phase = 0
+      out light1 0
+      show display1 "Движение!"
+    elif time() >= due + 2 then
+      phase = 0
+      out light1 0
+      show display1 "Победа"
+    end
+  end
+end

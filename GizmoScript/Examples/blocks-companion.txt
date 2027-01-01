@@ -1,0 +1,12 @@
+on start
+  drive motor1 follow
+end
+on press button1
+  if mode == 0 then
+    mode = 1
+    drive motor1 stop
+  else
+    mode = 0
+    drive motor1 follow
+  end
+end

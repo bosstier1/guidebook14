@@ -1,0 +1,21 @@
+on point pointer1
+  target pointed
+end
+on press button1
+  grab arm1
+end
+on press button2
+  store arm1
+end
+on press button3
+  take arm1 1
+end
+on press button4
+  apply arm1
+end
+on press button5
+  throw arm1
+end
+on failed arm1
+  ok = task(read(arm1,"error"))
+end

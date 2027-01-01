@@ -1,0 +1,3 @@
+on tick
+  out hud1 str(read(atmos1,"pressure"))
+end

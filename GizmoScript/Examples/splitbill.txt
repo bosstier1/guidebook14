@@ -1,0 +1,14 @@
+on start
+  write kb1 "prompt" "Сумма и гости, например 101 4"
+end
+on type kb1
+  bill = floor(num(split(typed, " ", 0)))
+  guests = floor(num(split(typed, " ", 1)))
+  if bill > 0 and guests > 0 then
+    share = floor(bill / guests)
+    extra = bill - share * guests
+    show display1 str(guests - extra) + " по " + str(share) + ", " + str(extra) + " по " + str(share + 1)
+  else
+    show display1 "Пример 101 4"
+  end
+end

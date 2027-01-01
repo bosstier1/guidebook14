@@ -1,0 +1,6 @@
+on scan
+  write display1 "1" scanned
+  write display1 "2" read(id1)
+  write display1 "3" read(id1, "job")
+  write display1 "4" "ID: " + str(read(id1, "present"))
+end

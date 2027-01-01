@@ -1,0 +1,749 @@
+﻿Спрайты НИО · Guide Book 14 3.6
+https://github.com/dead-space-server/dead-space-14/tree/c93c0c4ba18184b24695c78b626a8041d95b91d0/Resources/Textures
+В справочнике отображается первый кадр, для составных спрайтов совмещены слои. Обложки окрашены по прототипам книг. Условия соответствующих наборов указаны ниже.
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Clothing/Back/Backpacks/electropack.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2d26ce62c273d025bed77a0e6c4bdc770b789bb0
+
+Clothing/Back/Backpacks/holding.rsi
+holding.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1
+
+Clothing/Back/Specific/harmpack.rsi
+icon.png
+CC0-1.0
+Created by EmoGarbage404 (github) for Space Station 14
+
+Clothing/Eyes/Hud/diag.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem
+
+Clothing/Hands/Gloves/KnuckleDusters/syndicateknuckleduster.rsi
+syndicateknuckleduster.png
+CC-BY-SA-3.0
+Icon taken from ParadiseSS13 at commit https://github.com/ParadiseSS13/Paradise/commit/391f296ed9b06d9bd13daca5b51c68740e714f1f; In hand sprites done by Unkn0wnGh0st333 on github, inhand-kangaroo by brainfood (github)
+
+Clothing/Hands/Gloves/northstar.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/pull/37864/commits/efdef3f1f997d1c0575c36cd31a5db575d1df0ca#diff-a4eb7c89f7231f0aaf0c2f69d730dea56383019f2aa5c6a1d91a82c781b528e6. Modified by hercoyote23 (github) for SS14, inhand sprites by SeamLesss (Github), inhand-kangaroo sprite by brainfood (Github)
+
+Clothing/Hands/Gloves/powerglove.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/55d823b97dda098a1b2ee9edfca7155c753e456e. Inhand sprites by SeamLesss (Github)
+
+Clothing/Head/Helmets/eva_syndicate.rsi
+icon.png
+CC-BY-SA-3.0
+Sprite edited by Flareguy for SS14, modified from space suit sprites taken from tgstation at commit https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a. Vox state based off of biosuit, taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79. Vulpkanin and Reptilian states by TiniestShark (Github).
+
+Clothing/Neck/Scarfs/red.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da | In hand sprites sprited by PuroSlavKing (Github) for Space Station 14
+
+Clothing/OuterClothing/Hardsuits/cybersun.rsi
+icon.png
+CC-BY-SA-3.0
+Created by discord:IAmRasputin#5242, vox state made by Flareguy for SS14, monkey state made by MercerBray for Ss14, equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by casiliuscestus for SS14. Sprite made by Gtheglorious based on the sprite made by emisse for ss14, vox state made by Flareguy for SS14, monkey state made by MercerBray for Ss14, Tail sprites by Tiniest Shark (github), plaf version made by yri_nouri (discord)
+
+Clothing/OuterClothing/Hardsuits/syndicate.rsi
+icon.png
+CC-BY-SA-3.0
+Created by discord:IAmRasputin#5242, equipped-OUTERCLOTHING-monkey made by Dutch-VanDerLinde, vox state made by Flareguy for SS14, equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by casiliuscestus (GitHub), equipped-OUTERCLOTHING-scurret modified from equipped-OUTERCLOTHING by FairlySadPanda (Github) Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/fb2d71495bfe81446159ef528534193d09dd8d34, equipped-OUTERCLOTHING-monkey made by Dutch-VanDerLinde, vox state made by Flareguy for SS14, equipped-OUTERCLOTHING-scurret modified from equipped-OUTERCLOTHING by FairlySadPanda (Github), Tail sprites by Tiniest Shark (github), plaf version made by yri_nouri (discord)
+
+Clothing/OuterClothing/Hardsuits/syndieelite.rsi
+icon.png
+CC-BY-SA-3.0
+Created by discord:IAmRasputin#5242. Vox state made by Flareguy for SS14. equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by casiliuscestus (GitHub) for SS14. Taken from vg at commit https://github.com/vgstation-coders/vgstation13/commit/a16e41020a93479e9a7e2af343b1b74f7f2a61bd. Vox state made by Flareguy for SS14. Tail sprites by Tiniest Shark (github), plaf version made by yri_nouri (discord)
+
+Clothing/OuterClothing/Vests/webvest.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state by Flareguy for SS14
+
+Clothing/Shoes/Boots/magboots-science.rsi
+icon.png
+CC-BY-SA-3.0
+Drawn by Ubaser, resprited by fazan_saverg (842350861123452948) on discord. Vox states made by Flareguy.
+
+Clothing/Shoes/Boots/magboots-syndicate.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-FEET-vox & on-equipped-FEET-vox state taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/31d6576ba8102135d058ef49c3cb6ecbe8db8a79/icons/mob/species/vox/shoes.dmi, and equipped-FEET-vox state modified to fix inconsistencies
+
+Clothing/Shoes/Boots/speedboots.rsi
+icon.png
+CC0-1.0
+Created by EmoGarbage404. Vox states made by Flareguy, modified from magboots.rsi
+
+Mobs/Silicon/chassis.rsi
+medical.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/faf6db214927874c19b8fa8585d26b5d40de1acc, derelict generic sprites modified by GoldenCan(GitHub), xenoborg sprites, created and modified by Samuka-C (github), Derelict Engineer, Janitor, Miner, Medical, and Assault Borg sprites by _miket on Discord, minor resprite of the service borg by Kittygyat (github), red cross on Syndi Medical Borg changed to blue to avoid Geneva issues by CDWimmer (GitHub), xenoborg_heavy_rad by august-sun (Github), universal by amaliz (discord)
+
+Objects/Devices/Holoprojectors/atmos.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, inhands by TiniestShark (GitHub)
+
+Objects/Devices/chameleon_projector.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/71a1fee2f13730adee5302d34bfa0f0262314d63,  Inhands by TiniestShark (github), decharging, icon and powered seperated by ScarKy0(Github)
+
+Objects/Devices/desynchronizer.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/blob/2712e62ee56d46e6ae11fcb3b16d401a01179ec1/icons/obj/device.dmi, inhands sprited by Flareguy for Space Station 14
+
+Objects/Devices/payload.rsi
+payload-explosive-armed.png
+CC0-1.0
+Taken from https://github.com/tgstation/tgstation/blob/master/icons/obj/assemblies/new_assemblies.dmi
+
+Objects/Devices/pinpointer.rsi
+pinpointer-way.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/59f2a4e10e5ba36033c9734ddebfbbdc6157472d, station and syndicate pinpointer resprited by Ubaser, inhands by TiniestShark (github). xenoborg by Samuka-C (github). Modified by @whatston3 and @Quantum-cross (github) to center the sprite so arrow rotation is around the proper axis.
+
+Objects/Devices/swapper.rsi
+icon.png
+CC-BY-SA-3.0
+tgstation at https://github.com/tgstation/tgstation/commit/71a1fee2f13730adee5302d34bfa0f0262314d63, resprite by KREKS
+
+Objects/Fun/Instruments/h_synthesizer.rsi
+icon.png
+CC-BY-SA-3.0
+https://github.com/vgstation-coders/vgstation13 at 8d9c91e19cb52713c7f7f1804c2b6f7203f8d331. Supersynth sprite made by moomoobeef.
+
+Objects/Fun/push_horn.rsi
+icon.png
+CC-BY-SA-3.0
+sprites by mubururu_ (github)
+
+Objects/Materials/Sheets/other.rsi
+uranium.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24  and skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/72ef384db938dfef549413970258cda93d42dafb, plasma_2 & plasma_3 combined from plasma, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос, uranium made by Made by inspector_jeleshka (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Misc/books.rsi
+cover_strong.png, decor_spine.png, detail_bookmark.png, icon_origami.png, icon_question.png, paper.png
+CC-BY-SA-3.0
+Base sprite taken at: https://github.com/tgstation/tgstation/commit/37fb6bc6dd20005775dde8d886f48f7722606b77 , splitted on layers by TheShuEd (github), icon_honk made by hq._.dishka (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Misc/module.rsi
+harddisk.png
+CC-BY-SA-3.0
+Taken from https://github.com/tgstation/tgstation at 0d9c9a8233dfc3fc55edc538955a761a6328bee0, generic, service, command, science, security, medical, supply, and engineering taken from shiptest at https://github.com/shiptest-ss13/Shiptest/pull/1473, additional sprites created by EmoGarbage404, cpu_syndicate sprite derived from previous examples and created by Alpaccalypse at https://github.com/space-wizards/space-station-14/pull/34104, cpu_wizard by ScarKy0
+
+Objects/Misc/pens.rsi
+pen.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432. pen_centcom is a resprited version of pen_cap by PuroSlavKing (Github). Luxury pen is drawn by Ubaser. pen_wizard based on overpriced_pen by Velken.
+
+Objects/Misc/stock_parts.rsi
+micro_laser.png
+CC-BY-SA-3.0
+Taken from BeeStation at commit https://github.com/BeeStation/BeeStation-Hornet/commit/3eed41635791f62b3f7b60f411e3c4427d842a15б, triphasic_scan_module.png modified by github:Morb0
+
+Objects/Power/portable_recharger.rsi
+charging.png
+CC-BY-SA-3.0
+Sprited by Lomovar
+
+Objects/Power/power_cells.rsi
+microreactor.png
+CC-BY-SA-3.0
+sprites based on https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068. power cells edited by EmoGarbage404, potato edited by @Doru991
+
+Objects/Specific/Chemistry/beaker_bluespace.rsi
+beakerbluespace.png
+CC-BY-SA-3.0
+Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/commit/740ff31a81313086cf16761f3677cf1e2ab46c93, sprites in hands by @mishutka09
+
+Objects/Specific/Janitorial/advmop.rsi
+advmop.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/b136cf653c4926e475f8d39b34cd1b713331865a, wielded versions by Psychpsyo. Fill levels by Tayrtahn on GitHub.
+
+Objects/Specific/Mech/mecha.rsi
+hamtr.png, honker.png, ripley.png
+CC-BY-SA-3.0
+Taken from https://github.com/tgstation/tgstation at at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, hamtr made by brainfood1183 (github), Ripley edits by TiniestShark (Github)
+
+Objects/Specific/Medical/defibsmall.rsi
+icon.png
+CC0-1.0
+Created by EmoGarbage404 (github) for Space Staiton 14 and modified by alzore_(Discord)
+
+Objects/Specific/Medical/defibsyndi.rsi
+icon.png
+CC0-1.0
+Created by EmoGarbage404 (github) for Space Staiton 14 and modified by alzore_(Discord)
+
+Objects/Specific/Medical/implanter.rsi
+implanter0.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/vgstation-coders/vgstation13/commit/1cdfb0230cc96d0ba751fa002d04f8aa2f25ad7d, resprite by @linkblyat, in-hand sprites by SeamLesss (github)
+
+Objects/Specific/Medical/syndi_implanter.rsi
+implanter1.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/PestoVerde322/tgstation/blob/37460afeeb24f84e591d538e40bb04e60aef9cf8/icons/obj/syringe.dmi, in-hand sprites by SeamLesss (github)
+
+Objects/Specific/Medical/syndihypo.rsi
+hypo.png
+CC-BY-SA-3.0
+Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/1cdfb0230cc96d0ba751fa002d04f8aa2f25ad7d and modified by emisse for ss14, further modified with fill sprites by SlamBamActionman (github), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Specific/Research/anomalyscanner.rsi
+icon.png
+CC-BY-SA-3.0
+Created by EmoGarbage, Inhands by TiniestShark based off of /tg station's health analyzer at https://github.com/tgstation/tgstation/commit/c7e5ca401c91cb1351c2f68cda3fe35634c4dba2
+
+Objects/Specific/Research/researchdisk.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428
+
+Objects/Specific/Robotics/borgmodule.rsi
+cargo.png, engineering.png, generic.png, icon-anomalies.png, icon-appraisal.png, icon-artifacts.png, icon-artistry.png, icon-auto-surgeon.png, icon-bomb.png, icon-cables.png, icon-chem.png, icon-chemist.png, icon-clown-adv.png, icon-clown.png, icon-construction.png, icon-defib.png, icon-diagnosis.png, icon-fire-extinguisher.png, icon-gardening.png, icon-grappling-gun.png, icon-harvesting.png, icon-inflatable.png, icon-light-replacer.png, icon-mining-adv.png, icon-mining.png, icon-mop-adv.png, icon-mop.png, icon-musique.png, icon-pen.png, icon-rcd.png, icon-syndicate.png, icon-tools-adv.png, icon-tools.png, icon-treatment.png, janitor.png, medical.png, science.png, service.png, syndicate.png, syndicateborgbomb.png
+CC0-1.0
+Created by EmoGarbage404 (github) for Space Station 14. icon-construction.png created by deltanedas (github). syndicateborgbomb.png created by Mangohydra (github). icon-chem.png & icon-mining-adv.png created by mubururu_ (github) icon-inflatable.png made by FungiFellow (GitHub), Xenoborg modules sprites by Samuka-C (github), icon-artistry by Kittygyat, icon-xenoborg-construction made by ThatGuyUSA (github), icon-xenoborg-shield by august-sun (GitHub), Nanite gun module sprite made by YoungThugSS14 (GitHub), icon-xenoborg-rocket by beck-thompson (GitHub), icon-xenoborg-laser3 by august-sun (GitHub), icon-xenoborg-radioactive by august-sun (GitHub), icon-xenoborg-bio by beck-thompson (GitHub)
+
+Objects/Specific/Robotics/mmi.rsi
+borg_remote_module.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/cf45322c7ee16f9d7e43d5260daf24ceb77c1b25
+
+Objects/Tiles/tile.rsi
+astroice.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, additional attributions available in the Resources/Textures/Tiles/attributions.yml file. Ice tile and Snow tile modifications, Astreroid tile and in-hands created by Southbridge-fur (github) Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, additional attributions available in the Resources/Textures/Tiles/attributions.yml file. Ice tile and Snow tile modifications, Astreroid tile and in-hands created by Southbridge-fur (github), Astro-asteroid by kosticia (Github), Ironsands concrete variants modified from other concrete and inhands modified from generic inhands by SeaWyrm (github Aearo-Deepwater)
+
+Objects/Tools/handdrill.rsi
+handdrill.png
+CC-BY-NC-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/8fdee6e4e3dacdb7a12efaac132933dc0fc649b4
+
+Objects/Tools/handdrilldiamond.rsi
+handdrill.png
+CC-BY-NC-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/8fdee6e4e3dacdb7a12efaac132933dc0fc649b4 and modified by alzore_
+
+Objects/Tools/handheld_mass_scanner.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from Frontier Station, created by Tem Armoff https://github.com/new-frontiers-14/frontier-station-14/pull/484/files, Inhand sprites by onesch
+
+Objects/Tools/upgrade.rsi
+display.png
+CC-BY-SA-3.0
+Taken from https://github.com/tgstation/tgstation at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae.
+
+Objects/Tools/welder_experimental.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1
+
+Objects/Vehicles/atv.rsi
+vehicle.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, resprited by decortes (discord)
+
+Objects/Vehicles/janicart.rsi
+vehicle.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a
+
+Objects/Weapons/Grenades/holyhandgrenade.rsi
+icon.png
+CC-BY-SA-3.0
+Made by slava0135 (github) for ss14. Inhands by TiniestShark (github)
+
+Objects/Weapons/Grenades/shrapnelgrenade.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/b13d244d761a07e200a9a41730bd446e776020d5. Inhands by TiniestShark (github)
+
+Objects/Weapons/Guns/Ammunition/Casings/shotgun_shell.rsi
+base.png, beanbag.png
+CC-BY-SA-3.0
+https://github.com/discordia-space/CEV-Eris/raw/e1d495c3faf4642b6ec1c4be8acc7cd5bc51d785/icons/obj/ammo.dmi, improvised ammo from https://github.com/tgstation/tgstation/ at commit fb2d71495bfe81446159ef528534193d09dd8d34, uranium ammo is a modification of the slug sprite by Boaz1111, resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Ammunition/Magazine/Grenade/grenade_cartridge.rsi
+base.png, icon.png
+CC-BY-SA-3.0
+created by TheShuEd (github) for Space Station 14
+
+Objects/Weapons/Guns/Basic/kinetic_accelerator.rsi
+icon.png
+CC-BY-SA-3.0
+icon by RiceMar1244 based on tgstation at https://github.com/tgstation/tgstation/commit/8b7f8ba6a3327c7381967c550f185dffafd11a57; inhand, wield, and belt equip sprites by RiceMar1244
+
+Objects/Weapons/Guns/Basic/spraynozzle.rsi
+icon.png
+CC-BY-SA-3.0
+tgstation at https://github.com/tgstation/tgstation/commit/f7337f1aa9efdcc1403ca4771d638e0634074537
+
+Objects/Weapons/Guns/Battery/advancedlasergun.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from Paradise at https://github.com/ParadiseSS13/Paradise/commit/1d0e3dde0f89e7926be32a3706883c3f003931f8, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Battery/laser_cannon.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from vgstation at https://github.com/vgstation-coders/vgstation13/commit/125c975f1b3bf9826b37029e9ab5a5f89e975a7e, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Battery/particle_decelerator.rsi
+base.png
+CC-BY-SA-3.0
+Created by TheShuEd (github) for Space Station 14
+
+Objects/Weapons/Guns/Battery/temp_gun.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/b98afcd1400b0f398bf1322b2b20de57ccf7bb0c and modified by Flareguy. equipped-BACKPACK, equipped-SUITSTORAGE, inhand-left and inhand-right states modified by Flareguy using ion rifle states
+
+Objects/Weapons/Guns/Battery/xray.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/167a810bc8534a56c74ffa8f1373acd3b1ac70ee/icons/obj/guns/energy/xray.dmi, backpack sprite by peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Cannons/syringe_gun.rsi
+syringe_gun.png
+CC-BY-SA-3.0
+Taken from vgstation13 at https://github.com/vgstation-coders/vgstation13 at f91dfe2e0dba1b7a8b9a0fa18251340920979a62, held sprite by ScarKy0
+
+Objects/Weapons/Guns/LMGs/l6.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/237d8f7894617007d75c71d5d9feb4354c78debd/icons/obj/guns/lmg.dmi, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Launchers/china_lake.rsi
+icon.png
+CC-BY-SA-4.0
+Taken/modified from cev-eris at https://github.com/discordia-space/CEV-Eris/pull/6042/commits/64916c98f4847acc4adf3a2416bf78c005fd7dd7, https://github.com/discordia-space/CEV-Eris/blob/master/icons/obj/guns/launcher/grenadelauncher.dmi, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Launchers/tether_gun.rsi
+base.png
+CC-BY-SA-3.0
+Sprited by discord Kheprep#7153
+
+Objects/Weapons/Guns/Pistols/cobra.rsi
+icon.png
+CC-BY-SA-3.0
+Taken/modified from pireamaineach at https://github.com/tgstation/tgstation/pull/43407/commits/b92e11e94466be5bcb465b781decf83764401ac1, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Pistols/mk58.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from desertrose at https://github.com/DesertRose2/desertrose/commit/120961e254d7f83a6e00a02c76e734f9e5019345, https://github.com/DesertRose2/desertrose/blob/master/icons/obj/guns/projectile.dmi, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Pistols/viper.rsi
+icon.png
+CC-BY-SA-3.0
+Taken/modified from tgstation at https://github.com/tgstation/tgstation/pull/41804/commits/1baf679a544505960cebd071425f1df60669cdf3, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Rifles/lecter.rsi
+icon.png
+CC-BY-SA-3.0
+Taken/modified from tgstation at https://github.com/tgstation/tgstation/pull/41393/commits/1e56473177d0994d163c9edca3d13d6e5b640cc4, https://github.com/tgstation/tgstation/tree/master/icons/obj/weapons/guns backpack sprite by Peptide (copy of carbine), backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/SMGs/c20r.rsi
+icon.png
+CC-BY-SA-3.0
+Taken/modified from tgstation at https://github.com/tgstation/tgstation/pull/41804/commits/1baf679a544505960cebd071425f1df60669cdf3, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/SMGs/drozd.rsi
+icon.png
+CC-BY-SA-3.0
+Taken/modified from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/56cbafd6ad8c013ccd5472d6c4a0db790f7f872a/icons/obj/guns/projectile/drozd.dmi, sprite modification by Jaсkal 298/TaralGit, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космо
+
+Objects/Weapons/Guns/Shotguns/bulldog.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/1b6831dab1e1a74c0d91f2229adb87abbb089d31, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Shotguns/enforcer.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from https://github.com/tgstation/tgstation/ at commit fb2d71495bfe81446159ef528534193d09dd8d34, bolt-open modified from icon.png by Flareguy, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Snipers/bolt_gun_wood.rsi
+base.png
+CC-BY-SA-3.0
+Taken from InterBay13 at https://github.com/AndySok/InterBay13/commit/84824582fe1381d9ea6282b9da407994ab8ab509, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244. Reagent fill sprites by RedBookcase on Github.
+
+Objects/Weapons/Guns/Snipers/heavy_sniper.rsi
+base.png
+CC-BY-SA-3.0
+made by pyfya (discord) for Space Station 14 server Мёртвый Космос
+
+Objects/Weapons/Guns/Turrets/sentry_turret.rsi
+cover_closed.png
+CC-BY-SA-3.0
+Taken from vgstation at https://github.com/vgstation-coders/vgstation13/blob/04b0e91bac8989d27a504124a0f636b41098d016/icons/obj/turrets.dmi. Modified by chromiumboy.
+
+Objects/Weapons/Melee/e_dagger.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation
+
+Objects/Weapons/Melee/e_sword.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation
+
+Objects/Weapons/Melee/e_sword_double.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation
+
+Objects/Weapons/Melee/gorilla.rsi
+icon.png
+CC0-1.0
+Design, inhands, and storage sprite by SpaceRox1244 (github) and icon by EmoGarbage404 (github)
+
+Objects/Weapons/Melee/truncheon.rsi
+icon.png
+CC-BY-SA-3.0
+Modified from tgstation at commit https://github.com/tgstation/tgstation/commit/555fa0ed9f380509156d94131bd8a3f1c1fee1cf
+
+Objects/Weapons/Throwable/bola.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from Citadel Station at https://github.com/Citadel-Station-13/Citadel-Station-13/commit/3cfea7eb92246d311de8b531347795bc76d6dab6, Inhands taken from TG Station at https://github.com/tgstation/tgstation/commit/8facec32c9716ec43819057b868bd5c03a05d13d
+
+Structures/Machines/anomaly_sync.rsi
+base.png
+CC0-1.0
+Created by ThrShuEd (github) for Space Station 14
+
+Structures/Machines/artifact_analyzer.rsi
+display.png
+CC-BY-SA-3.0
+Created by EmoGarbage404
+
+Structures/Machines/artifact_crusher.rsi
+icon.png
+CC-BY-SA-3.0
+Made by brainfood1183 (github) for ss14
+
+Structures/Machines/cloning.rsi
+pod_0.png
+CC-BY-SA-3.0
+Sprite from tgstation at commit https://github.com/tgstation/tgstation/commit/1da0b5547e02db0db48d0bc93926c26bd8888347, resprite by amaliz(discord) for space station 14 server Мёртвый космос
+
+Structures/Machines/computers.rsi
+computer.png, television.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/bd6873fd4dd6a61d7e46f1d75cd4d90f64c40894. comm_syndie made by Veritius, based on comm. generic_panel_open made by Errant, commit https://github.com/space-wizards/space-station-14/pull/32273, comms_wizard and wizard_key by ScarKy0, request- variants transfer made by EmoGarbage404 (github), xenorobot by Samuka-C (github), request-sec respraited by cerberus7008 for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/bd6873fd4dd6a61d7e46f1d75cd4d90f64c40894. comm_syndie made by Veritius, based on comm. generic_panel_open made by Errant, commit https://github.com/space-wizards/space-station-14/pull/32273, comms_wizard and wizard_key by ScarKy0, request- variants transfer made by EmoGarbage404 (github), xenorobot by Samuka-C (github), ai-fixer-progress and -purge sprites made by chromiumboy, generic_syndie_keys and request-syndie modified from generic_keys and request by SlamBamActionman
+
+Structures/Machines/exosuit_fabricator.rsi
+fab-idle.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/1da0b5547e02db0db48d0bc93926c26bd8888347
+
+Structures/Machines/fat_sucker.rsi
+display.png
+CC-BY-SA-3.0
+taken from /tg/station at commit https://github.com/tgstation/tgstation/commit/48370e5a35a19eab427d3e403b653e65fa391ca2
+
+Structures/Machines/flatpacker.rsi
+base.png
+CC0-1.0
+Taken from tgstation, edited by andrew_fenriz (discord) for Space Station 14 server Мёртвый Космос
+
+Structures/Machines/microwave_syndie.rsi
+mw.png
+CC-BY-SA-3.0
+Taken from /tg/station at commit 9065b811726ae52be5d1889f436c01a24efbf47a, edited by github user @Flareguy for Space Station 14, modified by Vermidia, resprited by @mishutka09, inhand edited by andrew_fenriz (discord) for Space Station 14 server Мёртвый Космос
+
+Structures/Machines/protolathe_hypercon.rsi
+building.png
+CC-BY-SA-3.0
+Created by UbaserB (GitHub) for SS14
+
+Structures/Machines/seed_extractor.rsi
+seedextractor.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24. Modified by potato1234x (github) for SS14
+
+Structures/Machines/stasis_bed.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a
+
+Structures/Machines/tech_disk_printer.rsi
+display.png
+CC0-1.0
+Created by EmoGarbage, icon & unshaded changed by lzk228
+
+Structures/Piping/Atmospherics/thermomachine.rsi
+freezerOff.png
+CC-BY-SA-3.0
+Base sprites taken from tgstation, splitted to display on two layers (machinebody/panel) by Menshin, for SS14, edited by chromiumboy
+
+Structures/Power/Generation/portable_generator.rsi
+portgen0.png
+CC-BY-SA-3.0
+Taken from https://github.com/Baystation12/Baystation12/blob/caa635edb97c58301ccdc64757eba323b6673cf3/icons/obj/structures/portgen.dmi. Adapted to SS14 and portgen3 sprites made by PJB3005.
+
+Structures/Power/cage_recharger.rsi
+full.png
+CC-BY-SA-3.0
+Created by TheShuEd (github) for Space Station 14
+
+Structures/Power/turbo_recharger.rsi
+empty.png
+CC-BY-SA-3.0
+adapted from https://github.com/discordia-space/CEV-Eris/raw/9ea3eccbe22e18d24653949067f3d7dd12194ea9/icons/obj/stationobjs.dmi by EmoGarbage404 (github)
+
+Structures/Shuttles/gyroscope.rsi
+base.png
+CC-BY-SA-3.0
+Made with love by Shaeone
+
+Structures/Wallmounts/camera.rsi
+cameracase.png
+CC-BY-SA-3.0
+Taken from /tg/station at https://github.com/tgstation/tgstation/commit/6bfe3b2e4fcbcdac9159dc4f0327a82ddf05ba7bi
+
+Structures/cargo_telepad.rsi
+display.png
+CC-BY-SA-3.0
+Taken from /vg/station at commit 5c50dee8fb2a55d6be3b3c9c90a782a618a5506e Cut out for unshaded by metalgearsloth
+
+_ADT/Clothing/Shoes/Boots/advanced.rsi
+icon.png
+CC-BY-SA-3.0
+Made by nope_ingeneer
+
+_ADT/Objects/Specific/cyberhypo.rsi
+hypo.png
+CC-BY-SA-3.0
+Created by discord:ROBUSTyanka#3178, inhand-left/inhand-right by axaxaxaxaxa_axa (Discord)
+
+_DeadSpace/Clothing/Eyes/Hud/pnv-synd.rsi
+icon.png
+CC-BY-SA-3.0
+Мade by inspector_jeleshka (discord) for Space Station 14 server Мёртвый Космос, edited by pyfya (discord)
+
+_DeadSpace/Clothing/Eyes/Hud/pnv.rsi
+icon.png
+CC-BY-SA-3.0
+Мade by inspector_jeleshka (discord) for Space Station 14 server Мёртвый Космос, edited by pyfya (discord)
+
+_DeadSpace/Clothing/Eyes/Hud/taipan_advhud.rsi
+icon.png
+CC-BY-SA-3.0
+Made by IntegerTempest. Equipped-EYES-arachnid modified from equipped-EYES by HTMLSystem, edited by andrew_fenriz (discord) for SS14 server Мёртвый Космос
+
+_DeadSpace/Clothing/Eyes/Hud/thermal_experimental.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/3f51609e62619249b715cdf66a2aebdd955c8afc. Resprite by werj_
+
+_DeadSpace/Clothing/Hands/gloves_arkalis.rsi
+icon.png
+CC-BY-SA-3.0
+made by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Clothing/OuterClothing/reactive_armor.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation, icons/obj/clothing/suits/armor.dmi and icons/mob/clothing/suits/armor.dmi
+
+_DeadSpace/Clothing/Shoes/Boots/super_mag_boots.rsi
+icon.png
+CC-BY-SA-3.0
+equipped and inhand from https://scrubby.melonmesa.com/icon/search/adv_soldier_dark-boots-sealed?codebase=ds13-2.0 ; icon https://scrubby.melonmesa.com/icon/search/magboot?codebase=yog resprited by thezuti(discord) and resprited again from space-wizard by awkskieru for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Consumable/Drinks/syndie_shaker.rsi
+base.png
+CC-BY-SA-3.0
+Created by kieru01 (discord) for Space Station 14 server Мёртвый Космос, resprited by sastr. (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Devices/Holoprojectors/bullet_blocker_projector.rsi
+icon.png
+CC-BY-SA-4.0
+Created by august-sun(github) for Space Station 14, resprited by itak_privet_chat (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Devices/idcards.rsi
+emag.png
+CC-BY-SA-3.0
+created by andrew_fenriz and semkagamez (discord) for DS14
+
+_DeadSpace/Objects/Fun/hand_teleporter.rsi
+icon.png
+CC-BY-SA-3.0
+taken from https://github.com/BlueMoon-Labs/MOLOT-BlueMoon-Station/pull/179, icon resprite by thezuti(discord), inhand by okhrimm (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Gizmo/arcade_terminal.rsi
+deck.png, screen.png
+CC-BY-SA-3.0
+Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Gizmo/boards.rsi
+machine.png
+CC-BY-SA-3.0
+Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Gizmo/injector.rsi
+injector.png
+CC-BY-SA-3.0
+Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Gizmo/misc.rsi
+cartridge.png
+CC-BY-SA-3.0
+Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Specific/Hydroponics/plant_bag.rsi
+icon.png
+CC-BY-SA-3.0
+Sprited by fyrmor (Discord) for server Space Station 14 Мёртвый Космос
+
+_DeadSpace/Objects/Specific/Mech/mecha.rsi
+bloodredripley.png
+CC-BY-SA-3.0
+Taken from https://github.com/tgstation/tgstation, recolored by andrew_fenriz (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Specific/Research/experiscanner.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at commit 0797cd8b58f862b195b5843c502d5bfcae3742df (icons/obj/devices/scanner.dmi, icons/mob/inhands/items/devices_lefthand.dmi, devices_righthand.dmi)
+
+_DeadSpace/Objects/Specific/Research/pyroclastic_shard.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation, icons/obj/devices/new_assemblies.dmi
+
+_DeadSpace/Objects/Specific/Robotics/borgmodule.rsi
+cargo.png, icon-pka.png
+CC0-1.0
+Icons made by andrew_fenriz (discord) for Space Station 14 server Мёртвый Космос, cargo-module created by EmoGarbage404 (github) for Space Station 14.
+
+_DeadSpace/Objects/Tools/welder_industrial_taipan.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1, edited by robot_winter (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Vehicles/hoverbike.rsi
+vehicle.png
+CC-BY-SA-3.0
+Sprited for New Frontier by erhardsteinhauer
+
+_DeadSpace/Objects/Weapons/Guns/Ammunition/Boxes/pistol.rsi
+incendiarydisplay.png
+CC-BY-SA-3.0
+Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/ca674eff9d23e04357b7609ef7e07eadfc1a993f, modified by ps3moira (github), resprited by dakone22 (github) for Space Station 14 server Мёртвый Космос, resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Weapons/Guns/Battery/multishot.rsi
+icon-0.png
+CC-BY-SA-3.0
+Made by kieru01 (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Weapons/Guns/Bow/crossbow.rsi
+icon-1.png
+CC-BY-SA-3.0
+Taken from https://github.com/ss220-space/Paradise, edited by andrew_fenriz and inhand by protogen_leopard for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Weapons/Guns/Carbines/sks_scope.rsi
+icon.png
+CC-BY-SA-4.0
+Made by bolshoyponos (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Objects/Weapons/Guns/Rifels/xc67.rsi
+icon.png
+CC-BY-SA-3.0
+Adventure Time Team, resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос 
+
+_DeadSpace/Objects/Weapons/Melee/magmite/magmite-crusher.rsi
+icon.png
+CC-BY-SA-3.0
+Copyright by https://github.com/ParadiseSS13/Paradise
+
+_DeadSpace/RIGs/EVA/backpack.rsi
+icon.png
+CC-BY-SA-3.0
+Made by pyfya (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/RIGs/Engineer/backpack.rsi
+icon.png
+CC-BY-SA-3.0
+Made by pyfya (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/RIGs/Parts/core.rsi
+adv.png, medium.png
+CC-BY-SA-3.0
+Taken from tgstation at commit Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/782006a07ef7f16f70128489b3e78b210ee4bbbe
+
+_DeadSpace/RIGs/Research/backpack.rsi
+icon.png
+CC-BY-SA-3.0
+Made by pyfya (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/RIGs/Salvage/Standart/backpack.rsi
+icon.png
+CC-BY-SA-3.0
+Made by pyfya (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/RIGs/Security/Advanced/backpack.rsi
+icon.png
+CC-BY-SA-3.0
+Made by pyfya (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/RIGs/Security/Standart/backpack.rsi
+icon.png
+CC-BY-SA-3.0
+Made by pyfya (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/SecurityBorg/borg_module_sec.rsi
+icon-arrest.png, icon-energy.png, security.png
+CC-BY-SA-3.0
+Taken from github https://github.com/space-syndicate/space-station-14
+
+_DeadSpace/SecurityBorg/securityborg.rsi
+sec.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation and re-sprite by mally0352, re-sprite (sec, sec_e, sec_l, sec_e_r) for down edited by golubok_epta
+
+_DeadSpace/Structures/Machines/Computers.rsi
+law_board_configurator_console.png
+CC-BY-SA-3.0
+Made by axaxaxaxaxa_axa (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Structures/Machines/Taipan/cargo_telepad.rsi
+display.png
+CC-BY-SA-3.0
+Taken from /vg/station at commit 5c50dee8fb2a55d6be3b3c9c90a782a618a5506e Cut out for unshaded by metalgearsloth
+
+_DeadSpace/Structures/Machines/Taipan/exosuit_fabricator.rsi
+fab-idle.png
+CC-BY-SA-3.0
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/1da0b5547e02db0db48d0bc93926c26bd8888347, edited by mutemaid (discord) for Space Station 14 server Мёртвый Космос
+
+_DeadSpace/Structures/Machines/Taipan/protolathe_hypercon.rsi
+building.png
+CC-BY-SA-3.0
+Created by UbaserB (GitHub) for SS14, edited by mutemaid (discord) for SS14 server Мёртвый Космос
+
+_DeadSpace/Structures/Machines/holopad_h.rsi
+base.png
+CC-BY-SA-3.0
+Taken from tgstation at https://github.com/tgstation/tgstation/pull/80025/commits/f0cc8856d4c1b6b3933524a2d37581cc81c3c05b, /icons/obj/machines/floor.dmi. Edited by chromiumboy
+
+_DeadSpace/Structures/Machines/reverse_engineering.rsi
+icon.png
+CC-BY-SA-3.0
+Taken from tgstation at commit 0797cd8b58f862b195b5843c502d5bfcae3742df (icons/obj/machines/research.dmi)

@@ -1,0 +1,12 @@
+on press button1
+  peak = 0
+  began = time()
+  write display1 "1" "Новый рейс"
+end
+on tick
+  impact = abs(read(accel1, "acceleration"))
+  if impact > peak then
+    peak = impact
+    write display1 "1" "Пик " + str(peak) + " через " + str(round(time() - began)) + " с"
+  end
+end

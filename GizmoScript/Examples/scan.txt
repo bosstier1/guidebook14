@@ -1,0 +1,16 @@
+on scan
+  if not read(health1, "present") then
+    state = "Нет данных"
+  elif read(health1, "dead") then
+    state = "Мёртв"
+  elif read(health1, "crit") then
+    state = "Критическое состояние"
+    beep speaker1
+  else
+    state = "Жив"
+  end
+  write display1 "1" scanned
+  write display1 "2" state
+  write display1 "3" "Урон: " + str(read(health1))
+  write display1 "4" read(species1)
+end

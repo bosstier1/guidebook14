@@ -1,0 +1,10 @@
+on start
+  drive motor1 follow
+end
+on tick
+  show display1 read(atlas1,"tile") + " / " + str(read(lidar1,"forward"))
+end
+on press button1
+  caption = picture()
+  ok = task(caption)
+end

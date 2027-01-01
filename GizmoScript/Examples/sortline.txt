@@ -1,0 +1,12 @@
+on start
+  out port1 1
+end
+on enter port1
+  sent = divert("east")
+  if not sent then
+    timer retry 1
+  end
+end
+on timer retry
+  sent = divert("east")
+end

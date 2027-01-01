@@ -1,0 +1,6 @@
+on tick
+  write display1 "1" str(read(atmos1, "pressure")) + " kPa / " + str(read(atmos1, "temp")) + " K"
+  write display1 "2" "O2 %: " + str(read(atmos1, "oxygen")) + " / N2 %: " + str(read(atmos1, "nitrogen"))
+  write display1 "3" "CO2 %: " + str(read(atmos1, "co2"))
+  write display1 "4" "Плазма %: " + str(read(atmos1, "plasma"))
+end

@@ -1,0 +1,17 @@
+on start
+  write kb1 "prompt" "Часы минуты длительность"
+end
+on type kb1
+  hh = floor(num(split(typed, " ", 0)))
+  mm = floor(num(split(typed, " ", 1)))
+  span = floor(num(split(typed, " ", 2)))
+  if hh < 0 or hh >= 24 or mm < 0 or mm >= 60 or span <= 0 then
+    show display1 "Пример 23 45 30"
+    stop
+  end
+  total = hh * 60 + mm + span
+  days = floor(total / 1440)
+  hours = floor(total / 60) - days * 24
+  mins = total - floor(total / 60) * 60
+  show display1 sub(str(hours + 100), 1, 2) + ":" + sub(str(mins + 100), 1, 2) + " / дней +" + str(days)
+end

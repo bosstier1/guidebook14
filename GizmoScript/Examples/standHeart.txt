@@ -1,0 +1,3 @@
+on tick
+  show display1 "Питание " + str(read(diag1))
+end

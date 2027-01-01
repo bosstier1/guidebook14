@@ -1,0 +1,37 @@
+Корпоративный закон · https://wiki.deadspace14.net/Корпоративный_Закон
+https://wiki.deadspace14.net/images/f/fd/KZ.png
+Участники вики МК14 · https://creativecommons.org/licenses/by-nc-sa/4.0/
+Unmodified sprites. Source: https://github.com/dead-space-server/dead-space-14/tree/447d25f7c73bf97b70e3cc3420edf1058847d60f/Resources
+Textures/Objects/Weapons/Guns/Battery/temp_gun.rsi/base.png | CC-BY-SA-3.0 | Taken from tgstation at https://github.com/tgstation/tgstation/commit/b98afcd1400b0f398bf1322b2b20de57ccf7bb0c and modified by Flareguy. equipped-BACKPACK, equipped-SUITSTORAGE, inhand-left and inhand-right states modified by Flareguy using ion rifle states
+Textures/_DeadSpace/Objects/Weapons/Guns/Launchers/rpg70.rsi/icon.png | CC-BY-SA-3.0 | Created by sastr. (discord) for Space Station 14 server Мёртвый Космос
+CC-BY-SA-3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+Guide Book 14 · 4.0.0 · https://github.com/dead-space-server/dead-space-14/tree/118d2a52e85b6166c2ecca2fed4f85a0398384b0/Resources/Textures
+olivier | _DeadSpace/Objects/NewYear/festive.rsi/olivier.png | CC-BY-SA-3.0 | Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+herring | _DeadSpace/Objects/NewYear/festive.rsi/herring.png | CC-BY-SA-3.0 | Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+mimosa | _DeadSpace/Objects/NewYear/festive.rsi/mimosa.png | CC-BY-SA-3.0 | Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+aspic | _DeadSpace/Objects/NewYear/festive.rsi/aspic.png | CC-BY-SA-3.0 | Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+cookie_fortune | Objects/Consumable/Food/snacks.rsi/cookie_fortune.png | CC-BY-SA-3.0 | Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, chinese from paradise, ticket by peptide, cnds-trash based on boritos-trash and syndicakes modified by potato1234x, ramen from https://github.com/discordia-space/CEV-Eris/raw/f7aa28fd4b4d0386c3393d829681ebca526f1d2d/icons/obj/drinks.dmi. Some inhands by Orsoniks, resprite nutribrick&mrebrownie include inhands by mutemaid (Discord/GitHub-for ss14 server Мёртвый Космос).
+paper | Objects/Misc/bureaucracy.rsi/paper.png | CC-BY-SA-3.0 | Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432. paper_stamp-syndicate by Veritius. paper_receipt, paper_receipt_horizontal by eoineoineoin. paper_stamp-greytide by ubaser. paper_stamp-psychologist by clinux. syndicate_card by Aserovich. paper_stamp_wizard by brassicaprime69 (Discord), acquisition_form acquisition_form_words and acquisition_form_header by sowelipililimute (GitHub), paper inhands by TiniestShark (Github)
+brain | Mobs/Species/Human/organs.rsi/brain.png | CC-BY-SA-3.0 | brain, ears, eyeball-l, eyeball-r, heart-on, heart-off, kidney-l, kidney-r, liver, lung-l, lung-r, stomach, tongue, taken from /tg/station 13 at https://github.com/tgstation/tgstation/commit/c4b7f3c41b6742aca260fe60cc358a778ba9b8c8 | appendix, appendix-inflamed, muscle, nerve, vessel taken from CEV-Eris at https://github.com/discordia-space/CEV-Eris/commit/476e374cea95ff5e8b1603c48342bf700e2cd7af | inhands by mubururu_ (github)
+heart-off | Mobs/Species/Human/organs.rsi/heart-off.png | CC-BY-SA-3.0 | brain, ears, eyeball-l, eyeball-r, heart-on, heart-off, kidney-l, kidney-r, liver, lung-l, lung-r, stomach, tongue, taken from /tg/station 13 at https://github.com/tgstation/tgstation/commit/c4b7f3c41b6742aca260fe60cc358a778ba9b8c8 | appendix, appendix-inflamed, muscle, nerve, vessel taken from CEV-Eris at https://github.com/discordia-space/CEV-Eris/commit/476e374cea95ff5e8b1603c48342bf700e2cd7af | inhands by mubururu_ (github)
+liver | Mobs/Species/Human/organs.rsi/liver.png | CC-BY-SA-3.0 | brain, ears, eyeball-l, eyeball-r, heart-on, heart-off, kidney-l, kidney-r, liver, lung-l, lung-r, stomach, tongue, taken from /tg/station 13 at https://github.com/tgstation/tgstation/commit/c4b7f3c41b6742aca260fe60cc358a778ba9b8c8 | appendix, appendix-inflamed, muscle, nerve, vessel taken from CEV-Eris at https://github.com/discordia-space/CEV-Eris/commit/476e374cea95ff5e8b1603c48342bf700e2cd7af | inhands by mubururu_ (github)
+whippedcream | Objects/Consumable/Food/Baked/pie.rsi/whippedcream.png | CC-BY-SA-3.0 | Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, the pumpkin and pumpkin slice are made by ss14nekow (Mute Maid), the mime tart slice and banana cream pie slice are made by rosysyntax.
+mandarin | _DeadSpace/Objects/NewYear/festive.rsi/mandarin.png | CC-BY-SA-3.0 | Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+peeled | _DeadSpace/Objects/NewYear/festive.rsi/peeled.png | CC-BY-SA-3.0 | Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+egg | Objects/Consumable/Food/egg.rsi/icon.png | CC-BY-SA-3.0 | Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi
+baseball_bat | Objects/Weapons/Melee/baseball_bat.rsi/icon.png | CC-BY-NC-SA-3.0 | Created by discord:𝘽𝙚𝙡𝙖𝙮#7441, vertical icon sprite by TiniestShark
+wrench | Objects/Tools/wrench.rsi/icon.png | CC-BY-SA-3.0 | Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1
+champagne | _DeadSpace/Objects/NewYear/champagne.rsi/icon.png | CC-BY-SA-3.0 | Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+ | Mobs/Animals/scurret/scurret.rsi/scurret.png | CC-BY-NC-SA-3.0 | Original sprite by Very-Soft (https://github.com/Very-Soft), edits by Hannah 'FairlySadPanda' Dawson. Displacement maps by Hannah 'FairlySadPanda' Dawson. Original creature concept by VIDEOCULT, and used with kind permission.
+ | Clothing/Head/Hats/centcom.rsi/equipped-HELMET.png | CC-BY-SA-3.0 | Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8
+ | Objects/Consumable/Drinks/champagneglass.rsi/fill-4.png | CC-BY-SA-3.0 | drawn by verslebas. Fills levels by Tayrtahn.
+ | Objects/Consumable/Drinks/champagneglass.rsi/icon.png | CC-BY-SA-3.0 | drawn by verslebas. Fills levels by Tayrtahn.
+avava.png — первый кадр scurret с фуражкой ЦК. glass.png — слои бокала шампанского. Составные спрайты распространяются на условиях исходных лицензий.
+
+Sprites from https://github.com/dead-space-server/dead-space-14/tree/118d2a52e85b6166c2ecca2fed4f85a0398384b0/Resources/Textures/ (first frames, trimmed for the lobby). https://creativecommons.org/licenses/by-sa/3.0/
+hamlet41.png — Mobs/Pets/hamlet.rsi/hamster-0.png · CC-BY-SA-3.0 · Created by brainfood# 7460, hamlet resprite by RamZ (discord), inhands made by Vermidia
+table41.png — Structures/Furniture/Tables/optable.rsi/operating_table.png · CC-BY-SA-3.0 · Taken from TauCetiStation at https://github.com/TauCetiStation/TauCetiClassic/commit/2456d1ba6ff2a506d0a5073c882ed89b7b67695b
+knife41.png — Objects/Specific/Medical/Surgery/scalpel.rsi/scalpel.png · CC-BY-SA-3.0 · Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/commit/476e374cea95ff5e8b1603c48342bf700e2cd7af
+necro41.png — _DeadSpace/Necromorfs/anomaly.rsi/anom.png · CC0-1.0 · Space Station 14 server Мёртвый Космос
+Virology — Structures/Machines/diagnoser.rsi/icon.png · CC0-1.0 · Created by EmoGarbage

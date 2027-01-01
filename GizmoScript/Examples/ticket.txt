@@ -1,0 +1,8 @@
+on start
+  write wifi1 "channel" "cargo"
+  write wifi1 "address" "desk"
+end
+on press button1
+  number = atomic("ticket",1)
+  show display1 number
+end

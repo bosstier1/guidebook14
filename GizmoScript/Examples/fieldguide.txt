@@ -1,0 +1,7 @@
+on point pointer1
+  target pointed
+  point laser1
+  write display1 "1" read(dir1,"distance")
+  write display1 "2" read(dir1)
+  write display1 "3" read(range1,"distance")
+end

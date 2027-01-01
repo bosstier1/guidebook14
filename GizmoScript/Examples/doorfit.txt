@@ -1,0 +1,13 @@
+on press button1
+  dist = read(range1, "distance")
+  if dist >= 8 then
+    show display1 "Подойдите ближе"
+  elif saved then
+    show display1 "Разница " + str(abs(dist - base))
+    saved = 0
+  else
+    base = dist
+    saved = 1
+    show display1 "Отсчёт " + str(base)
+  end
+end

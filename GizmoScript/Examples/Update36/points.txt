@@ -1,0 +1,3 @@
+function bonus(n)
+  return n * 2
+end

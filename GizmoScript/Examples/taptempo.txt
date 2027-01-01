@@ -1,0 +1,12 @@
+on press button1
+  now = time()
+  if taps == 0 or now - prev > 3 then
+    first = now
+    taps = 1
+    show display1 "Первый удар"
+  elif now > prev then
+    show display1 str(round(60 * taps / (now - first))) + " BPM"
+    taps = taps + 1
+  end
+  prev = now
+end

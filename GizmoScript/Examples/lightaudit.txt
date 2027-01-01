@@ -1,0 +1,15 @@
+on press button1
+  base = read(lux1, "level")
+  if base > 0 then
+    write display1 "1" "Эталон " + str(base)
+  else
+    write display1 "1" "Нужен свет"
+    write display1 "2" ""
+  end
+end
+on tick
+  if base > 0 then
+    ratio = round(read(lux1, "level") * 100 / base)
+    write display1 "2" str(ratio) + "% от эталона"
+  end
+end

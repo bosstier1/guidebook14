@@ -1,0 +1,7 @@
+on press button1
+  out vacuum1 1
+end
+on tick
+  write display1 "1" "Внутри: " + str(read(inventory1))
+  write display1 "2" "Свободно: " + str(read(inventory1, "free"))
+end

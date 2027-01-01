@@ -1,0 +1,9 @@
+on sense sensor1
+  state = alarm(1)
+  ok = siren("security","silent",5)
+  timer quiet 5
+end
+on timer quiet
+  state = alarm(0)
+  ok = siren("off")
+end

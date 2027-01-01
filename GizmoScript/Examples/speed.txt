@@ -1,0 +1,5 @@
+on tick
+  write display1 "1" "Скорость: " + str(read(accel1))
+  write display1 "2" "Ускорение: " + str(read(accel1, "acceleration"))
+  write display1 "3" "Угол: " + str(read(gyro1))
+end

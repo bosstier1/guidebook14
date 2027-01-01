@@ -1,0 +1,12 @@
+on press button1
+  out pump1 20
+end
+on press button2
+  out dose1 5
+end
+on press button3
+  out spray1 2
+end
+on press button4
+  out scoop1 5
+end

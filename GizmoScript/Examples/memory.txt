@@ -1,0 +1,9 @@
+on start
+  total = num(read(mem1, "total"))
+  show display1 total
+end
+on press button1
+  total = total + 1
+  write mem1 "total" total
+  show display1 total
+end

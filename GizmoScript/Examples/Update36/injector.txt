@@ -1,0 +1,7 @@
+on press button1
+  write injector1 "target" "seat"
+  dose = 2.5
+  out injector1 dose
+  reply = read(injector1,"status")
+  left = read(injector1,"volume")
+end

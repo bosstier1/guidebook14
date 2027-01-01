@@ -1,0 +1,19 @@
+on start
+  out port1 1
+end
+on tick
+  write display1 "1" read(stock1)
+  write display1 "2" read(reader1,"code")
+end
+on press button1
+  out mark1 "cargo"
+end
+on press button2
+  out sort1 "cargo"
+end
+on press button3
+  out splitstack1 1
+end
+on press button4
+  out eject1 1
+end

@@ -1,0 +1,23 @@
+on press button1
+  active = 1 - active
+  if active then
+    due = time() + 60
+    rest = 0
+    show display1 "Работа 60 с"
+  else
+    show display1 "Стоп"
+  end
+end
+on tick
+  if active and time() >= due then
+    rest = 1 - rest
+    beep speaker1
+    if rest then
+      due = time() + 15
+      show display1 "Отдых 15 с"
+    else
+      due = time() + 60
+      show display1 "Работа 60 с"
+    end
+  end
+end

@@ -1,0 +1,9 @@
+on start
+  total = 0
+end
+on click "plus"
+  total = total + 1
+end
+on click "clear"
+  total = 0
+end

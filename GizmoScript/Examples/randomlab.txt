@@ -1,0 +1,7 @@
+function doubleval(x)
+  return x * 2
+end
+on press button1
+  sample = read(random1)
+  show display1 str(sample) + " x 2 = " + str(doubleval(sample))
+end

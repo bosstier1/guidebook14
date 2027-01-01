@@ -1,0 +1,4 @@
+on press button1
+  msg = "Привет, станция!"
+  say speaker1 msg
+end

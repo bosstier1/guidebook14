@@ -1,0 +1,6 @@
+on scan
+  write display1 "1" scanned
+  write display1 "2" "Заряд: " + str(read(meter1, "charge"))
+  write display1 "3" "Нагрузка: " + str(read(meter1, "load"))
+  write display1 "4" "APC: " + str(read(meter1, "power"))
+end

@@ -1,0 +1,8 @@
+on tick
+  stock = read(injector1,"volume")
+end
+on press button1
+  write injector1 "target" "seat"
+  out injector1 5
+  reply = read(injector1,"status")
+end

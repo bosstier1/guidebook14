@@ -1,0 +1,13 @@
+on press button1
+  ax = read(gps1, "gridx")
+  ay = read(gps1, "gridy")
+  marked = 1
+end
+on tick
+  if marked then
+    dx = ax - read(gps1, "gridx")
+    dy = ay - read(gps1, "gridy")
+    write display1 "1" "X " + str(dx) + " / Y " + str(dy)
+    write display1 "2" "До точки " + str(round(sqrt(dx * dx + dy * dy) * 10) / 10)
+  end
+end

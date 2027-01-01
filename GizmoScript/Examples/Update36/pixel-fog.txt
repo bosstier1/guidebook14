@@ -1,0 +1,6 @@
+part scout actor crew_engineer 0 3
+part mast decor generator 0 1
+squad scout
+vision mast
+fog 4
+construction on

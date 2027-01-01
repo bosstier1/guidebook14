@@ -1,0 +1,15 @@
+on press button1
+  if running then
+    running = 0
+    show display1 (read(clock1, "shift") - began)
+  else
+    began = read(clock1, "shift")
+    running = 1
+    show display1 0
+  end
+end
+on tick
+  if running then
+    show display1 (read(clock1, "shift") - began)
+  end
+end

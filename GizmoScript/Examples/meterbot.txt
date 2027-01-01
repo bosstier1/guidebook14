@@ -1,0 +1,10 @@
+on point pointer1
+  target pointed
+  show display1 "Масса " + str(read(scales1))
+  write display1 "2" "Цвет " + str(read(pigment1))
+  write display1 "3" "Скорость " + str(read(approach1))
+end
+on press button1
+  marked = mark("cargo")
+  show display1 tag()
+end

@@ -1,0 +1,19 @@
+on press button1
+  place = str(read(gps1, "room"))
+  if len(place) == 0 then
+    show display1 "Нет маяка"
+  elif found == 0 then
+    first = place
+    found = 1
+    show display1 "1/3 " + place
+  elif place == first or (found == 2 and place == second) then
+    show display1 "Уже были"
+  elif found == 1 then
+    second = place
+    found = 2
+    show display1 "2/3 " + place
+  else
+    found = 0
+    show display1 "3/3 Тур завершён"
+  end
+end

@@ -1,0 +1,9 @@
+on point pointer1
+  target pointed
+  drive motor1 selected
+end
+on arrive motor1
+  drive motor1 stop
+  sent = charge()
+  show display1 sent
+end

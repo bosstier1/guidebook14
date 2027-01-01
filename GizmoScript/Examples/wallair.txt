@@ -1,0 +1,9 @@
+on tick
+  if read(air1,"ready") then
+    main = str(round(read(air1,"pressure"))) + " кПа"
+    detail = str(round(read(air1,"temperature"))) + " C"
+  else
+    main = "Нет данных"
+    detail = read(air1,"status")
+  end
+end

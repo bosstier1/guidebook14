@@ -1,0 +1,18 @@
+on press button1
+  target critical
+  if read(health1, "crit") then
+    show display1 read(health1, "name")
+    drive motor1 selected
+  else
+    drive motor1 stop
+    show display1 "Цель не найдена"
+  end
+end
+on arrive motor1
+  drive motor1 stop
+  beep speaker1
+end
+on lost motor1
+  drive motor1 stop
+  show display1 "Цель потеряна"
+end

@@ -1,0 +1,15 @@
+on start
+  tune radio1 1459
+end
+on press button1
+  send radio1 "gz1"
+end
+on press button2
+  send radio1 "gz2"
+end
+on press button3
+  send radio1 "gz3"
+end
+on press button4
+  send radio1 "gz4"
+end

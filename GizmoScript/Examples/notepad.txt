@@ -1,0 +1,7 @@
+on start
+  write kb1 "prompt" "Текст заметки"
+end
+on type kb1
+  out log1 typed
+  show display1 typed
+end

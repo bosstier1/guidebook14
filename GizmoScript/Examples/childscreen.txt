@@ -1,0 +1,3 @@
+on event "ping"
+  show display1 payload
+end

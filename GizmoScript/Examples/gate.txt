@@ -1,0 +1,10 @@
+on scan
+  write display1 "1" scanned
+  write display1 "2" "Предметов: " + str(read(detector1, "count"))
+  write display1 "3" "Оружие: " + str(read(detector1, "weapon"))
+  write display1 "4" "Боеприпасы: " + str(read(detector1, "ammo"))
+  out light1 read(detector1, "weapon")
+  if read(detector1, "weapon") then
+    beep speaker1
+  end
+end

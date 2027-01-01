@@ -1,0 +1,10 @@
+on start
+  ok = pet("name","Гайка")
+  drive motor1 follow
+end
+on press button1
+  ok = pet("feed")
+  ok = eyes("happy")
+  ok = stage("heart")
+  ok = note(0)
+end

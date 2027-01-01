@@ -1,0 +1,18 @@
+on start
+  out safety1 0
+  out servo1 "south"
+  out fancharge1 "disarm"
+end
+on enter plate1
+  if read(iff1, "friendly") then
+    stop
+  end
+  out safety1 1
+  if read(safety1, "armed") then
+    out fancharge1 "arm"
+    if read(fancharge1, "armed") then
+      out fancharge1 "trigger"
+    end
+  end
+  out safety1 0
+end

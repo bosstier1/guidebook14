@@ -1,0 +1,2 @@
+object king 15 8 boss medibot 210
+enemy king 440 3 10 54 12 hunt

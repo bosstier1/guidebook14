@@ -1,0 +1,13 @@
+on start
+  out lock1 1
+end
+on press button1
+  out lock1 0
+  timer close 5
+end
+on press button2
+  out lock1 1
+end
+on timer close
+  out lock1 1
+end

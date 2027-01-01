@@ -1,0 +1,13 @@
+on tick
+  pressure = read(atmos1, "pressure")
+  msg = str(pressure) + " kPa"
+  show display1 msg
+  if pressure < 70 and not warning then
+    warning = 1
+    beep speaker1
+    out light1 1
+  elif pressure > 80 and warning then
+    warning = 0
+    out light1 0
+  end
+end

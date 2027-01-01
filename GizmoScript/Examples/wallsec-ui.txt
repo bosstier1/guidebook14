@@ -1,0 +1,7 @@
+<screen theme="station" mode="shared" tiles="1x1">
+  <column>
+    <heading>Код угрозы</heading>
+    <text value="{main}" color="gold"/>
+    <text value="{detail}"/>
+  </column>
+</screen>

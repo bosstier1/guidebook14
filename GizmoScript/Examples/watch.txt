@@ -1,0 +1,7 @@
+on start
+  ok = listen("restart")
+end
+on tick
+  show display1 read(watchdog1)
+  ok = listen("restart")
+end

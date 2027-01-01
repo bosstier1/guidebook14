@@ -1,0 +1,6 @@
+on tick
+  write display1 "1" "Давление, кПа: " + str(read(atmos1, "pressure"))
+  write display1 "2" "Кислород, %: " + str(read(atmos1, "oxygen"))
+  write display1 "3" "Радиация: " + str(read(rad1, "rate"))
+  write display1 "4" "Температура, K: " + str(read(atmos1, "temp"))
+end

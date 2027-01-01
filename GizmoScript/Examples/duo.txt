@@ -1,0 +1,21 @@
+on start
+  leftscore = 0
+  rightscore = 0
+  label 12 55 "Кто быстрее до десяти?"
+end
+on press act
+  leftscore = leftscore + 1
+  score 1
+end
+on press p2act
+  rightscore = rightscore + 1
+  score 1
+end
+on tick
+  clear
+  label 10 54 "Игрок А " + str(leftscore)
+  label 10 84 "Игрок Б " + str(rightscore)
+  if leftscore >= 10 or rightscore >= 10 then
+    win
+  end
+end

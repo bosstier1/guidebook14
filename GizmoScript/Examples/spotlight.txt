@@ -1,0 +1,6 @@
+on tick
+  crowd = read(eye1)
+  record = max(record, crowd)
+  out light1 (crowd >= 2)
+  write display1 "1" "В кадре " + str(crowd) + " / пик " + str(record)
+end

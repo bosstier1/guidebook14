@@ -1,0 +1,7 @@
+on change accel1
+  out light1 1
+  timer dark 2
+end
+on timer dark
+  out light1 0
+end

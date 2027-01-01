@@ -1,0 +1,7 @@
+on tick
+  main = read(shift1,"time")
+  detail = read(shift1,"duration")
+  if read(shift1,"evac") then
+    detail = "Шаттл " + str(read(shift1,"shuttle")) + " с"
+  end
+end

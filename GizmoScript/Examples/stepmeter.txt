@@ -1,0 +1,3 @@
+on change accel1
+  out log1 read(accel1)
+end

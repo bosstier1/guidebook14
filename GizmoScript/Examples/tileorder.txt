@@ -1,0 +1,15 @@
+on start
+  write kb1 "prompt" "Ширина длина пачка"
+end
+on type kb1
+  width = floor(num(split(typed, " ", 0)))
+  depth = floor(num(split(typed, " ", 1)))
+  pack = floor(num(split(typed, " ", 2)))
+  if min(width, depth) > 0 and pack > 0 then
+    area = width * depth
+    packs = ceil(area / pack)
+    show display1 "Пол " + str(area) + " / пачек " + str(packs) + " / лишних " + str(packs * pack - area)
+  else
+    show display1 "Пример 7 5 10"
+  end
+end

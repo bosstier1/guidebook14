@@ -1,0 +1,14 @@
+on press button1
+  stepno = stepno + 1
+  if stepno == 1 then
+    out belt1 "forward"
+    show display1 "Вперёд"
+  elif stepno == 2 then
+    out belt1 "reverse"
+    show display1 "Назад"
+  else
+    out belt1 "stop"
+    show display1 "Стоп"
+    stepno = 0
+  end
+end

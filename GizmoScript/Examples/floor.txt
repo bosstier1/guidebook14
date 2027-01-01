@@ -1,0 +1,6 @@
+on tick
+  write display1 "1" read(floorprobe1)
+  write display1 "2" "Космос: " + str(read(floorprobe1, "space"))
+  write display1 "3" "Повреждение: " + str(read(floorprobe1, "damage"))
+  write display1 "4" "Решётка: " + str(read(floorprobe1, "grille"))
+end

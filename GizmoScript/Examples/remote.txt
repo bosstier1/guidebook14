@@ -1,0 +1,19 @@
+on start
+  tune radio1 1459
+  drive motor1 stop
+end
+on signal radio1
+  if signal == "gz1" then
+    target none
+    drive motor1 stop
+  elif signal == "gz2" then
+    target none
+    drive motor1 follow
+  elif signal == "gz3" then
+    target none
+    drive motor1 home
+  elif signal == "gz4" then
+    target none
+    drive motor1 wander
+  end
+end

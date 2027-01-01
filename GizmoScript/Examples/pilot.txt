@@ -1,0 +1,30 @@
+on start
+  drive motor1 stop
+end
+on point pointer1
+  target none
+  drive motor1 stop
+  write gps1 "point" 1
+  if read(gps1, "result") then
+    drive motor1 beacon
+  end
+end
+on hear mic1
+  if not read(mic1, "operator") then
+    stop
+  end
+  cmd = replace(replace(lower(heard), ".", ""), "!", "")
+  if cmd == "стоп" then
+    target none
+    drive motor1 stop
+  elif cmd == "за мной" then
+    target none
+    drive motor1 follow
+  elif cmd == "домой" then
+    target none
+    drive motor1 home
+  elif cmd == "гуляй" then
+    target none
+    drive motor1 wander
+  end
+end

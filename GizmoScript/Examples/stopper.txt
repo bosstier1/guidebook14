@@ -1,0 +1,7 @@
+on press button1
+  out fuse1 1
+end
+on press button2
+  out fuse1 0
+  drive motor1 follow
+end

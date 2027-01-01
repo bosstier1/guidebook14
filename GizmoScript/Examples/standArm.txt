@@ -1,0 +1,3 @@
+on tick
+  show display1 "Угол " + str(read(gyro1))
+end

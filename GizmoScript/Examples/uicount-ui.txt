@@ -1,0 +1,8 @@
+<screen theme="engineering" mode="shared" tiles="1x1">
+  <heading>Счётчик</heading>
+  <readout value="{total}" unit="шт."/>
+  <row>
+    <button id="plus">Добавить</button>
+    <button id="clear">Сброс</button>
+  </row>
+</screen>

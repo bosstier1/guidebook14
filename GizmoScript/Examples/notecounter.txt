@@ -1,0 +1,8 @@
+on start
+  show display1 read(ram1)
+end
+on press button1
+  total = num(read(drivecard1,"visits")) + 1
+  write drivecard1 "visits" total
+  show display1 total
+end

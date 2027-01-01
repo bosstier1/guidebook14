@@ -1,0 +1,15 @@
+on start
+  out safety1 0
+  out charge1 "disarm"
+  timer fuse 3
+end
+on timer fuse
+  out safety1 1
+  if read(safety1, "armed") then
+    out charge1 "arm"
+    if read(charge1, "armed") then
+      out charge1 "trigger"
+    end
+  end
+  out safety1 0
+end

@@ -1,0 +1,15 @@
+on press button1
+  if running then
+    running = 0
+    miss = round(abs(time() - began - 10) * 1000)
+    if not played or miss < best then
+      best = miss
+      played = 1
+    end
+    show display1 "Ошибка " + str(miss) + " / рекорд " + str(best) + " мс"
+  else
+    running = 1
+    began = time()
+    show display1 "Угадай 10 секунд"
+  end
+end

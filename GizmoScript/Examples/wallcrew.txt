@@ -1,0 +1,9 @@
+on tick
+  if read(crew1,"ready") then
+    main = "Всего " + str(read(crew1,"total"))
+    detail = "НИО " + str(read(crew1,"count:Science"))
+  else
+    main = "Нет данных"
+    detail = read(crew1,"status")
+  end
+end

@@ -1,0 +1,11 @@
+on start
+  out safety1 0
+end
+on point pointer1
+  if not read(pointer1) then
+    stop
+  end
+  target pointed
+  write display1 "1" "Допуск: " + str(read(safety1, "armed"))
+  write display1 "2" "Свой: " + str(read(iff1, "friendly"))
+end

@@ -1,0 +1,19 @@
+on press button1
+  valid = 0
+end
+on tick
+  if read(atmos1, "present") then
+    temp = round((read(atmos1, "temp") - 273.15) * 10) / 10
+    if not valid then
+      cold = temp
+      hot = temp
+      valid = 1
+    end
+    cold = min(cold, temp)
+    hot = max(hot, temp)
+    write display1 "1" str(temp) + " C"
+    write display1 "2" str(cold) + " ... " + str(hot)
+  else
+    write display1 "1" "Нет данных"
+  end
+end

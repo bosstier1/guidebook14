@@ -1,0 +1,20 @@
+on start
+  write kb1 "prompt" "1 Паук / 2 Глитч / 3 Реклама"
+end
+on scan
+  write display1 "1" scanned
+  write display1 "2" "Питание APC: " + str(read(diag1, "power"))
+  write display1 "3" "Урон: " + str(read(diag1, "damage"))
+  write display1 "4" "Сбой: " + str(read(diag1, "broken"))
+end
+on type kb1
+  if typed == "1" then
+    write display1 "4" "cure spider"
+  elif typed == "2" then
+    write display1 "4" "cure glitch"
+  elif typed == "3" then
+    write display1 "4" "cure adware"
+  else
+    write display1 "4" "1 Паук / 2 Глитч / 3 Реклама"
+  end
+end

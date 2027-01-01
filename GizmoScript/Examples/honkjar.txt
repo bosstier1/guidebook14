@@ -1,0 +1,13 @@
+on hear mic1
+  text = lower(heard)
+  if contains(text, "хонк") or contains(text, "honk") then
+    hits = hits + 1
+    if hits == 3 then
+      hits = 0
+      beep speaker1
+      show display1 "Пирог заслужен!"
+    else
+      show display1 "Хонков " + str(hits) + " из 3"
+    end
+  end
+end

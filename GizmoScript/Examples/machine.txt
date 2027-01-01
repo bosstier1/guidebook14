@@ -1,0 +1,6 @@
+on scan
+  write display1 "1" scanned
+  write display1 "2" "Питание APC: " + str(read(diag1, "power"))
+  write display1 "3" "Урон: " + str(read(diag1, "damage"))
+  write display1 "4" "Сбой: " + str(read(diag1, "broken"))
+end

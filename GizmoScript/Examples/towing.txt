@@ -1,0 +1,14 @@
+on point pointer1
+  target pointed
+  drive motor1 selected
+end
+on arrive motor1
+  ok = hitch()
+  if ok then
+    drive motor1 follow
+  end
+end
+on press button1
+  drive motor1 stop
+  ok = unhitch()
+end

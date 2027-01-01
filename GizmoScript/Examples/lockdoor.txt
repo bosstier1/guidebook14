@@ -1,0 +1,3 @@
+on press button1
+  door toggle
+end

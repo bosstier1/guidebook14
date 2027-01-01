@@ -1,0 +1,6 @@
+on start
+  field = "12...."
+end
+on click area
+  field = sub(field, 0, uicell) + "1" + sub(field, uicell + 1)
+end

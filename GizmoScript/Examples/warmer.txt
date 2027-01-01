@@ -1,0 +1,10 @@
+on start
+  out safety1 0
+end
+on press button1
+  out safety1 1
+  if read(safety1, "armed") then
+    out heat1 320
+  end
+  out safety1 0
+end

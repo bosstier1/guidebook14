@@ -1,0 +1,7 @@
+on think king
+  if ticks % 40 == 12 then
+    speech = "Прыгай!"
+    sound fx_metal_slam1 75
+    attack king shockwave 800 14
+  end
+end

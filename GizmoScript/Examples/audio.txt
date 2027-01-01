@@ -1,0 +1,5 @@
+on tick
+  write display1 "1" "Уровень: " + str(read(noise1))
+  write display1 "2" read(noise1, "kind")
+  write display1 "3" "Угол: " + str(read(noise1, "angle"))
+end

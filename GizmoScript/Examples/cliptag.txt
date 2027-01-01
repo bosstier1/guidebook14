@@ -1,0 +1,3 @@
+on tick
+  out light1 read(clip1)
+end

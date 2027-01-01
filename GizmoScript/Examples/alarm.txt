@@ -1,0 +1,7 @@
+on sense sensor1
+  beep speaker1
+  out light1 1
+end
+on leave sensor1
+  out light1 0
+end

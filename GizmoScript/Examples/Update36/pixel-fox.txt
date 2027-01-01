@@ -1,0 +1,26 @@
+on start
+  sprite pet 60 80 fox
+  sprite prize 112 72 "Objects/Specific/Hydroponics/apple.rsi#produce"
+end
+on tick
+  if held left then
+    move pet -3 0
+  end
+  if held right then
+    move pet 3 0
+  end
+  if held up then
+    move pet 0 (-3)
+  end
+  if held down then
+    move pet 0 3
+  end
+  if hit(pet, prize) then
+    score 1
+    beep
+    place prize rand(8, 136) rand(8, 136)
+  end
+  if score > 4 then
+    win
+  end
+end

@@ -1,0 +1,3 @@
+on press act
+  sound gun_laser 65
+end

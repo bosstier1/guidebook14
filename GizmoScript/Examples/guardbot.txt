@@ -1,0 +1,11 @@
+on press button1
+  fixed = not read(feet1)
+  ok = magnet(fixed)
+  ok = shield(fixed)
+end
+on tick
+  show display1 "Удар " + str(read(hit1))
+end
+on event "bump"
+  ok = task(read(bumper1,"side"))
+end

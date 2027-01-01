@@ -1,0 +1,22 @@
+on press button1
+  angle = read(gyro1)
+  delta = abs(angle - prev)
+  delta = delta - 360 * floor(delta / 360)
+  turn = min(delta, 360 - delta)
+  prev = angle
+  if stage == 0 then
+    stage = 1
+    out light1 0
+    show display1 "Поворот на 90"
+  elif stage == 1 and abs(turn - 90) <= 15 then
+    stage = 2
+    show display1 "Поворот на 180"
+  elif stage == 2 and turn >= 165 then
+    stage = 0
+    out light1 1
+    show display1 "Открыто!"
+  else
+    stage = 0
+    show display1 "Сброс"
+  end
+end

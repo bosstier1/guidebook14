@@ -1,0 +1,25 @@
+on start
+  write kb1 "prompt" "Целое число от 1 до 99"
+end
+on type kb1
+  guess = num(typed)
+  if guess < 1 or guess > 99 or guess != floor(guess) then
+    show display1 "От 1 до 99"
+    stop
+  end
+  if tries == 0 then
+    secret = floor(rand(1, 100))
+  end
+  tries = tries + 1
+  if guess == secret then
+    show display1 "Угадано за " + str(tries)
+    tries = 0
+  elif tries == 7 then
+    show display1 "Ответ " + str(secret)
+    tries = 0
+  elif guess < secret then
+    show display1 "Выше / осталось " + str(7 - tries)
+  else
+    show display1 "Ниже / осталось " + str(7 - tries)
+  end
+end

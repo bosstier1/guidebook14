@@ -1,0 +1,8 @@
+on press button1
+  show display1 "Заведён на минуту"
+  timer wake 60
+end
+on timer wake
+  beep speaker1
+  say speaker1 "Подъём!"
+end

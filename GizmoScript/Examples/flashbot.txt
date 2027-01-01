@@ -1,0 +1,56 @@
+on start
+  out safety1 0
+end
+on point pointer1
+  if phase == 2 and read(pointer1) and read(pointer1, "distance") <= 0.05 then
+    phase = 0
+    out light1 0
+    out safety1 1
+    if read(safety1, "armed") then
+      out flash1 1
+    end
+    out safety1 0
+    stop
+  end
+  phase = 0
+  drive motor1 stop
+  target none
+  out light1 0
+  out safety1 0
+  if read(pointer1, "tile") then
+    write gps1 "point" 1
+    if read(gps1, "result") then
+      phase = 1
+      drive motor1 beacon
+    end
+  elif read(pointer1) and read(pointer1, "distance") > 0.05 then
+    phase = 1
+    target pointed
+    drive motor1 selected
+  end
+end
+on arrive motor1
+  if phase != 1 or not read(motor1, "arrived") then
+    stop
+  end
+  drive motor1 stop
+  phase = 2
+  out light1 1
+  timer window 10
+end
+on lost motor1
+  phase = 0
+  drive motor1 stop
+  target none
+  out light1 0
+  out safety1 0
+end
+on timer window
+  if phase == 2 then
+    phase = 0
+    drive motor1 stop
+    target none
+    out light1 0
+    out safety1 0
+  end
+end

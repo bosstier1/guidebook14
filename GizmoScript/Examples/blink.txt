@@ -1,0 +1,6 @@
+on start
+  write light1 "blink" 0.5
+end
+on press button1
+  out light1 in(button1)
+end

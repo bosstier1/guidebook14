@@ -1,0 +1,9 @@
+on tick
+  if read(grid1,"ready") then
+    main = str(round(read(grid1,"generation") / 1000)) + " кВт"
+    detail = "Нагрузка " + str(round(read(grid1,"load") / 1000)) + " кВт"
+  else
+    main = "Нет данных"
+    detail = read(grid1,"status")
+  end
+end

@@ -1,0 +1,16 @@
+on start
+  write kb1 "prompt" "Имя+Имя"
+end
+on type kb1
+  leftname = lower(split(typed, "+", 0))
+  rightname = lower(split(typed, "+", 1))
+  if len(leftname) == 0 or len(rightname) == 0 then
+    show display1 "Пример Мим+Клоун"
+    stop
+  end
+  score = len(leftname) * len(rightname) * 7 + abs(len(leftname) - len(rightname)) * 11
+  if sub(leftname, 0, 1) == sub(rightname, 0, 1) then
+    score = score + 31
+  end
+  show display1 "Совместимость " + str(score - floor(score / 101) * 101) + "%"
+end

@@ -1,0 +1,6 @@
+on scan
+  write display1 "1" scanned
+  write display1 "2" read(probe1, "id")
+  write display1 "3" str(read(probe1, "size")) + " x " + str(read(probe1, "count"))
+  write display1 "4" read(mat1)
+end

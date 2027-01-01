@@ -1,0 +1,8 @@
+on tick
+  n = read(emp1, "count")
+  if n > old then
+    beep speaker1
+  end
+  old = n
+  show display1 n
+end

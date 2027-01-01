@@ -1,0 +1,5 @@
+on sense sensor1
+  visits = visits + 1
+  beep speaker1
+  show display1 visits
+end

@@ -1,0 +1,10 @@
+on start
+  write wifi1 "channel" "cargo"
+  write wifi1 "address" "hub"
+end
+on tick
+  show display1 fetch("ticket")
+end
+on press button1
+  show display1 read(peers1)
+end

@@ -1,0 +1,6 @@
+on tick
+  amount = read(wet1)
+  write display1 "1" "Объём: " + str(amount)
+  write display1 "2" read(wet1, "list")
+  out light1 (amount > 0)
+end

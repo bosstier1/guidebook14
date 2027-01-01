@@ -1,0 +1,6 @@
+on press button1
+  pulse link1
+end
+on signal link1
+  out bus1 2
+end

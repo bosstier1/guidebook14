@@ -1,0 +1,15 @@
+on start
+  write kb1 "prompt" "Приход, расход с минусом или сброс"
+end
+on type kb1
+  delta = floor(num(typed))
+  if lower(typed) == "сброс" then
+    stock = 0
+  elif stock + delta < 0 then
+    show display1 "Не хватает " + str(0 - stock - delta)
+    stop
+  else
+    stock = stock + delta
+  end
+  show display1 "Остаток " + str(stock)
+end

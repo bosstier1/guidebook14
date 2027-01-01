@@ -1,0 +1,18 @@
+on start
+  write kb1 "prompt" "Одно слово или точка"
+end
+on type kb1
+  word = lower(typed)
+  if word == "." then
+    turns = 0
+    show display1 "Новая цепочка"
+  elif len(word) < 2 or contains(word, " ") then
+    show display1 "Одно слово"
+  elif turns > 0 and sub(word, 0, 1) != tail then
+    show display1 "Нужна " + upper(tail)
+  else
+    turns = turns + 1
+    tail = sub(word, len(word) - 1, 1)
+    show display1 str(turns) + " / дальше " + upper(tail)
+  end
+end

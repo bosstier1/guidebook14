@@ -1,0 +1,7 @@
+on tick
+  if read(lux1) < 0.5 then
+    out light1 1
+  else
+    out light1 0
+  end
+end

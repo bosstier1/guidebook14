@@ -1,0 +1,7 @@
+on start
+  out safety1 0
+  out servo1 "south"
+end
+on press button1
+  show display1 read(servo1, "direction")
+end

@@ -1,0 +1,6 @@
+on press button1
+  out usb1 1
+end
+on press button2
+  out relay1 0
+end

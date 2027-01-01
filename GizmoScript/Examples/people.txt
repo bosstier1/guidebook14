@@ -1,0 +1,6 @@
+on tick
+  write display1 "1" "Видно: " + str(read(eye1))
+  write display1 "2" read(eye1, "names")
+  write display1 "3" "До первого: " + str(read(eye1, "distance:1"))
+  write display1 "4" "Первый в крите: " + str(read(eye1, "crit:1"))
+end

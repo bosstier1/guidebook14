@@ -1,0 +1,9 @@
+on tick
+  rate = read(rad1, "rate")
+  write display1 "1" "Уровень: " + str(rate)
+  write display1 "2" "Доза: " + str(read(rad1, "dose"))
+  if rate > 0 and not warning then
+    beep speaker1
+  end
+  warning = rate > 0
+end

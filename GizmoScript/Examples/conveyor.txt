@@ -1,0 +1,12 @@
+on tick
+  show display1 read(machine1,"ready")
+  out turn1 3
+end
+on press button1
+  if not read(detect1,"occupied") then
+    out piston1 1
+  end
+end
+on press button2
+  out turn1 1
+end

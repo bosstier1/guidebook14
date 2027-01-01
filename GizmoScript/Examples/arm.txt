@@ -1,0 +1,27 @@
+on start
+  out arm1 "west"
+end
+on tick
+  if read(arm1, "busy") then
+    stop
+  end
+  if read(arm1, "holding") then
+    if read(arm1, "direction") == "east" then
+      out arm1 "drop"
+    else
+      out arm1 "east"
+    end
+  else
+    if read(arm1, "direction") == "west" then
+      out arm1 "grab"
+    else
+      out arm1 "west"
+    end
+  end
+end
+on failed arm1
+  show display1 read(arm1, "error")
+end
+on released arm1
+  show display1 "OK"
+end

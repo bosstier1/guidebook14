@@ -1,0 +1,9 @@
+on tick
+  if read(sci1,"ready") then
+    main = "Изучено " + str(read(sci1,"unlocked"))
+    detail = read(sci1,"mode")
+  else
+    main = "Нет данных"
+    detail = read(sci1,"status")
+  end
+end

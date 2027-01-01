@@ -1,0 +1,4 @@
+on press button1
+  msg = floor(rand(1, 7))
+  show display1 msg
+end

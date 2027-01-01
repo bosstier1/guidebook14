@@ -1,0 +1,11 @@
+on start
+  last = time()
+end
+on hear mic1
+  best = max(best, floor(time() - last))
+  last = time()
+end
+on tick
+  write display1 "1" "Тишина " + str(floor(time() - last)) + " с"
+  write display1 "2" "Рекорд " + str(best) + " с"
+end

@@ -1,0 +1,24 @@
+on start
+  tune radio1 1459
+  drive motor1 stop
+end
+on signal radio1
+  if signal == "here" then
+    write gps1 "receive" 1
+    if read(gps1, "result") then
+      target none
+      drive motor1 beacon
+    end
+    stop
+  end
+  if signal == "gz1" then
+    target none
+    drive motor1 stop
+  elif signal == "gz2" then
+    target none
+    drive motor1 follow
+  elif signal == "gz3" then
+    target none
+    drive motor1 home
+  end
+end

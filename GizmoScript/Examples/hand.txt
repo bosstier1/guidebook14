@@ -1,0 +1,11 @@
+on start
+  drive motor1 stop
+end
+on point pointer1
+  target none
+  drive motor1 stop
+  write gps1 "point" 1
+  if read(gps1, "result") then
+    drive motor1 beacon
+  end
+end

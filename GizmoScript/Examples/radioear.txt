@@ -1,0 +1,4 @@
+on signal com1
+  play snd1 "ding"
+  say tts1 signal
+end

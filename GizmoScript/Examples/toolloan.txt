@@ -1,0 +1,15 @@
+on scan
+  who = str(read(id1))
+  if not read(id1, "present") or len(who) == 0 then
+    show display1 "Нет ID"
+  elif not busy then
+    borrower = who
+    busy = 1
+    show display1 "Выдано " + borrower
+  elif who == borrower then
+    busy = 0
+    show display1 "Возврат принят"
+  else
+    show display1 "Уже у " + borrower
+  end
+end

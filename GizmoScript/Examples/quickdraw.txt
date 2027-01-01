@@ -1,0 +1,23 @@
+on press button1
+  if phase == 0 then
+    phase = 1
+    due = time() + rand(2, 5)
+    show display1 "Ждите"
+  elif phase == 1 then
+    phase = 0
+    show display1 "Фальстарт"
+  else
+    phase = 0
+    out light1 0
+    score = round((time() - began) * 1000)
+    show display1 str(score) + " мс"
+  end
+end
+on tick
+  if phase == 1 and time() >= due then
+    phase = 2
+    began = time()
+    out light1 1
+    show display1 "ЖМИ"
+  end
+end

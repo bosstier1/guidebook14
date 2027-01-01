@@ -1,0 +1,6 @@
+on press button1
+  things = scan("tool")
+  for thing in things
+    added = queue(thing,10)
+  end
+end

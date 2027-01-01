@@ -1,0 +1,9 @@
+on tick
+  if read(sec1,"ready") then
+    main = read(sec1,"code")
+    detail = read(sec1,"state")
+  else
+    main = read(sec1,"code")
+    detail = read(sec1,"status")
+  end
+end

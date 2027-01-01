@@ -1,0 +1,17 @@
+:design
+theme doom
+tile P spawn east
+:map
+#########
+#P..D...X
+#########
+:rules
+door gate 5 2 pass
+put pass 3 2 key gold
+:script
+on pickup pass
+  message "ACCESS OK"
+  sound pickup
+end
+:hud
+<screen><column><progress value="{health}" max="100"/></column></screen>

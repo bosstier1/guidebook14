@@ -1,0 +1,24 @@
+on start
+  drive motor1 follow
+end
+on point pointer1
+  release grab1
+  if read(pointer1, "pullable") then
+    target pointed
+    drive motor1 selected
+  else
+    target none
+    drive motor1 follow
+  end
+end
+on arrive motor1
+  if read(pointer1, "pullable") then
+    pull grab1
+  end
+  target none
+  drive motor1 follow
+end
+on lost motor1
+  target none
+  drive motor1 follow
+end

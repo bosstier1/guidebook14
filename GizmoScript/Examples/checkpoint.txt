@@ -1,0 +1,9 @@
+on point pointer1
+  target pointed
+end
+on press button1
+  ok = finish("start")
+end
+on press button2
+  show display1 finish("end",0)
+end

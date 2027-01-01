@@ -1,0 +1,11 @@
+on start
+  tune radio1 1459
+end
+on press button1
+  msg = "SOS " + str(read(gps1))
+  send radio1 msg
+  show display1 msg
+end
+on signal radio1
+  show display1 signal
+end

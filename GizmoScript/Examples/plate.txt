@@ -1,0 +1,8 @@
+on enter plate1
+  show display1 item
+  out light1 1
+  beep speaker1
+end
+on leave plate1
+  out light1 read(plate1)
+end

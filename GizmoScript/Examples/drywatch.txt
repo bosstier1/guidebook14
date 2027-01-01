@@ -1,0 +1,13 @@
+on tick
+  if read(wet1) > 0 then
+    dirty = 1
+    lastwet = time()
+    write display1 "1" "Мокро"
+  elif dirty and time() - lastwet >= 5 then
+    dirty = 0
+    beep speaker1
+    write display1 "1" "Убрано"
+  elif dirty then
+    write display1 "1" "Проверяю пол"
+  end
+end
